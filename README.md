@@ -20,9 +20,16 @@ This was tested on one printer. The wipe looked clean and clearly better than st
 
 **Not tested:** X1 Carbon, X1, P1P, P1S, other nozzle sizes, other brushes and other plastics. These blocks may not be safe or useful there.
 
-## The brush
+## Is this your wiper?
 
-The bristle block is 16.7 mm wide and the wiper is 20.3 mm tall (seller's numbers). It clamps onto the waste chute where the original wiper sits.
+It is a generic screw-mounted "nozzle wiper" bought on Shopee. The listing pictures carry a ZanYaptr watermark. Check for these:
+
+- **Bristles:** two gray silicone inserts side by side, each covered in small round pins. The listing calls the insert "double-ended".
+- **Bracket:** an angled plastic (ABS, per the seller) holder, sold in black or white. The one tested here is white.
+- **Mounting:** a clamp at the bottom, tightened with a black hex-socket screw. It clamps onto the waste chute where the original wiper sits.
+- **Seller's sizes:** 16.7 mm across the bristle block, 20.3 mm tall overall, and a 5 mm mark at the clamp.
+
+The seller lists it for the Bambu Lab X1/P1 series. That is the seller's claim: these blocks were tested only on an X1E.
 
 It sits further left than a brush that clips into the original screw slot, such as the BIQU Panda Brush. That is why the strokes start at X66 to X70. The bristles are roughly between X65 and X88. This is estimated from photos, not measured.
 
