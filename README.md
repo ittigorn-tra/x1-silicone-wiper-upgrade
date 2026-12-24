@@ -169,6 +169,10 @@ Watch the first print start and the first filament change, ready to press **Stop
 
 To go back to stock, select your original printer preset and slice again.
 
+## A loose strand after a print
+
+You may find a loose strand of filament hanging from the nozzle when a print finishes. That is leftover plastic oozing out, and it should be fine. On the tested X1E, at the start of the next print the nozzle first loops just in front of the chute without touching the bristles, then heats up, wipes through the brush once and goes back to the chute before carrying on.
+
 ## Why the strokes look like this
 
 - The nozzle changes rows only at X92, on the right, to stay clear of the chute's black lever, which stands just behind the left part of the brush.
