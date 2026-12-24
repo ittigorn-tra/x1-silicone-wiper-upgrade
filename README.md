@@ -4,7 +4,7 @@ A small G-code change that makes a Bambu Lab X1E wipe its nozzle properly on an 
 
 The stock G-code mostly makes fast strokes along one line. This version adds slow strokes (F2500) over three rows of the brush (Y265, Y263 and Y261), so the whole brush is used. It runs at the start of a print and after every filament change, and adds roughly 5 seconds each time.
 
-<!-- Photo of the installed brush goes here. -->
+![The silicone brush installed on the waste chute of an X1E, with the black chute lever behind it and the toolhead to the right](images/silicone-wiper-installed.jpg)
 
 ## What has been tested
 
