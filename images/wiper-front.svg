@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="661" height="456" viewBox="-42 134 661 456">
-<rect x="-42" y="134" width="661" height="456" rx="16" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="711" height="456" viewBox="-42 134 711 456">
+<rect x="-42" y="134" width="711" height="456" rx="16" fill="#fff"/>
 <polygon points="150.0,235.2 446.0,235.2 446.0,304.0 422.0,328.0 358.0,328.0 358.0,472.0 454.0,472.0 454.0,496.0 342.0,496.0 342.0,515.2 454.0,515.2 462.0,536.0 438.0,560.0 294.0,560.0 274.8,536.0 274.8,496.0 238.0,456.0 238.0,432.0 150.0,288.0" fill="#e8e8e8" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
 <polygon points="358.0,392.0 438.0,392.0 438.0,472.0 358.0,472.0" fill="#dcdcdc" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="374.0,377.6 422.0,377.6 422.0,392.0 374.0,392.0" fill="#444" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="388.4,377.6 436.4,377.6 436.4,392.0 388.4,392.0" fill="#444" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
 <line x1="195.6" y1="220.8" x2="195.6" y2="184.0" stroke="#222" stroke-width="13" stroke-linecap="round"/>
 <line x1="195.6" y1="220.8" x2="195.6" y2="184.0" stroke="#777" stroke-width="10" stroke-linecap="round"/>
 <line x1="220.7" y1="220.8" x2="220.7" y2="184.0" stroke="#222" stroke-width="13" stroke-linecap="round"/>
@@ -33,4 +33,7 @@
 <line x1="488.0" y1="392.0" x2="506.0" y2="392.0" stroke="#222" stroke-width="1.6" />
 <line x1="488.0" y1="472.0" x2="506.0" y2="472.0" stroke="#222" stroke-width="1.6" />
 <text x="515.0" y="440.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="#111">5 mm</text>
+<line x1="404.4" y1="235.2" x2="404.4" y2="328.0" stroke="#222" stroke-width="1.6" stroke-dasharray="6 5"/>
+<line x1="426.8" y1="268.8" x2="492.0" y2="268.8" stroke="#222" stroke-width="1.6" />
+<text x="500.0" y="276.8" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="#111">screw slot</text>
 </svg>
