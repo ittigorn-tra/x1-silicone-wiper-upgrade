@@ -1,4 +1,4 @@
-# X1E silicone nozzle wiper G-code
+# X1 silicone nozzle wiper G-code
 
 A small G-code change that makes a Bambu Lab X1E wipe its nozzle properly on an aftermarket silicone brush.
 
