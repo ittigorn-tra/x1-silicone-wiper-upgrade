@@ -18,7 +18,12 @@ The stock G-code mostly makes fast strokes along one line. This version adds slo
 
 This was tested on one printer. The wipe looked clean and clearly better than stock, the purged plastic dropped into the chute, and the print had no stray black bits.
 
-**Not tested:** X1 Carbon, X1, P1P, P1S, other nozzle sizes, other brushes and other plastics. These blocks may not be safe or useful there.
+**Expected to work, but not tested:**
+
+- Plastics other than ABS+.
+- The X1 and X1 Carbon, because the chute works the same way and sits in the same position as on the X1E. Their stock G-code may differ, so match the lines in [Install](#install) before you edit.
+
+**Not tested, with no expectation either way:** P1P, P1S, other nozzle sizes and other brushes.
 
 ## Is this your wiper?
 
@@ -31,7 +36,7 @@ It is a generic screw-mounted "nozzle wiper". Check for these:
 - **Mounting:** a clamp at the bottom, tightened with a black hex-socket screw. It clamps onto the waste chute where the original wiper sits.
 - **Seller's sizes:** 16.7 mm across the bristle block, 20.3 mm tall overall, and 5 mm for the block that holds the clamp screw. The drawing is our own simplified sketch.
 
-The seller lists it for the Bambu Lab X1/P1 series. That is the seller's claim: these blocks were tested only on an X1E.
+The seller lists it for the Bambu Lab X1/P1 series. That is the seller's claim: these blocks were tested only on an X1E, and nothing here says they work on the P1 series.
 
 It sits further left than a brush that clips into the original screw slot, such as the BIQU Panda Brush. That is why the strokes start at X66 to X70. The bristles are roughly between X65 and X88. This is estimated from photos, not measured.
 
@@ -175,6 +180,6 @@ To go back to stock, select your original printer preset and slice again.
 
 ## Disclaimer and license
 
-Use at your own risk. This project is not affiliated with Bambu Lab.
+These blocks have been tested only on a Bambu Lab X1E with ABS+. Use on other plastics or printers is at your own risk, as is all use of this project. It is not affiliated with Bambu Lab.
 
 Released under the [MIT License](LICENSE). The few stock lines quoted above are Bambu Lab's and are shown only so you can find the right place.
