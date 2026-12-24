@@ -30,11 +30,12 @@ This was tested on one printer. The wipe looked clean and clearly better than st
 It is a generic screw-mounted "nozzle wiper". Check for these:
 
 <img src="images/wiper-dimensions.svg" width="440" alt="Simplified drawing of the wiper: a two-part pin brush on an angled bracket with a screw clamp, 16.7 mm across the bristle block, 20.3 mm tall, with a 5 mm screw block">
+<img src="images/wiper-front.svg" width="360" alt="Front view of the wiper as seen from the front of the printer: two bristle inserts side by side on an angled bracket, with the screw clamp on the right, 20.3 mm tall with a 5 mm screw block">
 
 - **Bristles:** two gray silicone inserts side by side, each covered in small round pins. The seller calls the insert "double-ended".
 - **Bracket:** an angled plastic (ABS, per the seller) holder, sold in black or white. The one tested here is white.
 - **Mounting:** a clamp at the bottom, tightened with a black hex-socket screw. It clamps onto the waste chute where the original wiper sits.
-- **Seller's sizes:** 16.7 mm across the bristle block, 20.3 mm tall overall, and 5 mm for the block that holds the clamp screw. The drawing is our own simplified sketch.
+- **Seller's sizes:** 16.7 mm across the bristle block, 20.3 mm tall overall, and 5 mm for the block that holds the clamp screw. The drawings are our own simplified sketches: a 3D view and a view from the front of the printer.
 
 The seller lists it for the Bambu Lab X1/P1 series. That is the seller's claim: these blocks were tested only on an X1E, and nothing here says they work on the P1 series.
 
